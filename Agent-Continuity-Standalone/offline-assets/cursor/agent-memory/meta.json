@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "lastRefreshIso": "",
+  "turnCount": 0,
+  "turnsSinceRefresh": 0,
+  "refreshReason": "bootstrap",
+  "staleMinutesThreshold": 30,
+  "staleTurnsThreshold": 8
+}

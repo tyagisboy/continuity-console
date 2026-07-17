@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \".cursor/hooks/before-submit-handoff.ps1\"",
+        "timeout": 20,
+        "failClosed": false
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \".cursor/hooks/after-response-capture.ps1\"",
+        "timeout": 20,
+        "failClosed": false
+      }
+    ]
+  }
+}

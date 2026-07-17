@@ -1,0 +1,46 @@
+# Live agent memory (machine-specific)
+.cursor/agent-memory/turn-log.ndjson
+.cursor/agent-memory/hook-errors.log
+.cursor/agent-memory/meta.json
+.cursor/agent-memory/current-handoff.md
+
+# Generated dashboard output
+Agent-Continuity-Dashboard/index.html
+
+# Dev backups and snapshots
+Agent-Continuity-Dashboard/backups/
+Agent-Continuity-Dashboard/snapshots/
+
+# Archived transcripts (local knowledge archive)
+knowledge/
+
+# Transfer / local-only notes
+TRANSFER-README.md
+
+# Release ZIPs (use Distribution/ for installers)
+releases/*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Distribution staging (sibling folder)
+../Distribution/staging/
+
+# Secrets
+.env
+.env.*
+*.pem
+credentials.json
